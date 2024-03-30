@@ -1,3 +1,3 @@
 - MarkDown
 - WinMarge
-  - [Install](/winmarge_install.md)
+  - [Install](https://github.com/hironab/md_docs/wiki/WinMarege_Install)
