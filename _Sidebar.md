@@ -1,3 +1,3 @@
 - MarkDown
 - WinMarge
-  - Install
+  - [Install](/winmarge_install.md)
